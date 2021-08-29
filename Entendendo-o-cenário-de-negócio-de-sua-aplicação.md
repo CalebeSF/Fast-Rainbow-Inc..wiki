@@ -1,13 +1,6 @@
-Calebe Ferreira
-Mateus de Pasquali
-Nicolas Pinsdorf 
+# Quem somos
+Nós somos a Fast Rainbow Inc. Somos uma empresa de vendas e acessórios para computadores, o nosso diferencial é a nossa velocidade em entregas proporcionada pela nossa transportadora altamente qualificada.
+# Contexto 
+Nosso cliente realiza seu pedido através do nosso site, assim que seu pedido é recebido e aprovado ele é encaminhado diretamente para nossa transportadora em que essa o enviará da maneira mais veloz possível. 
 
-1)	O tema escolhido foi: Alguém compra "Coisas" de Outro Alguém mediante a pagamento e responsabilização de entrega destas "Coisas"
-
-2)	Possíveis interações: Consumidor, Empresa e Transportadora.
-
-3)	Lista de Atividades: Consumidor: Pedido, empresa e recebimento do produto através da transportadora. 
-Empresa: Recebe o pedido do consumidor, verifica este e o pagamento, em caso geral de aprovação é enviado para a transportadora em que essa após o recebimento do produto, envia para o Consumidor.
-Transportadora: Recebe o produto que a empresa enviou e entrega no endereço solicitado pelo consumidor.
-
-4)	O cliente realiza o pedido de um produto, por sua vez a empresa recebe o pedido e ele vai para verificação, se aprovado o pedido e aprovado o pagamento o pedido é encaminhado à transportadora, se for aprovado que o pedido chegou a transportadora, ele é enviado ao consumidor, senão a transportadora comunica a empresa que não recebeu o produto, assim a empresa confirma se o produto foi enviado corretamente.
+![Fluxograma](https://drive.google.com/file/d/1oWMYX-QDG3u3b5xE4EX6KCHPSxLATQPf/view?usp=sharing)
