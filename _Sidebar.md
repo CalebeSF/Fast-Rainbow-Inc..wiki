@@ -1,0 +1,2 @@
+Nós somos a Fast Rainbow Inc. Somos uma empresa que vende produtos para o seu computador, e através de nós facilitamos o envio de nossos produtos por meio da nossa transportadora altamente veloz. 
+Fundadores: Calebe de Sá Ferreira, Mateus de Pasquali e Nicolas Pinsdorf.
