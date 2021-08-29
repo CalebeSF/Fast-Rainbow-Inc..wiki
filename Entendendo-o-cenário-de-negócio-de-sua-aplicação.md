@@ -1,13 +1,6 @@
-Calebe Ferreira TIA: 32088116 
-Mateus de Pasquali TIA: 32086997
-Nicolas Pinsdorf TIA: 32036108
-1) Analise o cenário de negócio do tema de projeto escolhido pelo seu grupo
-2) Definir as fronteiras do negócio a ser modelado.
-•	Definir quem e o quê pode ter interação com o negócio
-3) Liste as atividades de negócio
-•	Faça uma lista das atividades de negócio que cada elemento participa
-4) Identifique as informações de entrada e saída de cada atividade de negócio
-Faça um modelo que represente o Fluxo das Atividades de Negócio entre os envolvidos
+Calebe Ferreira
+Mateus de Pasquali
+Nicolas Pinsdorf 
 
 1)	O tema escolhido foi: Alguém compra "Coisas" de Outro Alguém mediante a pagamento e responsabilização de entrega destas "Coisas"
 
