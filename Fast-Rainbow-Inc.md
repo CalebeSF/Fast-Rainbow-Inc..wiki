@@ -15,7 +15,7 @@ Após o pedido ser recebido na transportadora, ele é enviado ao consumidor, sen
 
 ## Atores e Usos 
 Temos a presença de 3 Atores, sendo respectivamente:
-* Clientes - Em que esse escolhe o produto e realiza o pagamento.
+* Cliente - Em que esse escolhe o produto e realiza o pagamento.
 * Empresa - Em que essa verifica o pagamento para poder liberar o produto.
 * Transportadora - Em que essa recebe o produto e envia ao cliente.
 
