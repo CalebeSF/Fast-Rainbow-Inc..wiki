@@ -11,6 +11,9 @@ A empresa recebe o pedido e ele vai para verificação, se aprovado o pedido e a
 Após o pedido ser recebido na transportadora, ele é enviado ao consumidor, senão a transportadora comunica a empresa que não recebeu o produto. Assim a empresa confirma se o produto foi enviado corretamente e faz o envio ao cliente.
 ## Fluxograma
 ![Fluxograma](https://pbs.twimg.com/media/E9-s_rxWUAo_MBz?format=jpg&name=small) 
+## Diagrama de Caso de Uso
+
+## Atores e Usos 
 
 # Fundadores
 ## Calebe Ferreira
