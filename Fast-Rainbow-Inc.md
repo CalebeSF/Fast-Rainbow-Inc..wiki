@@ -12,7 +12,7 @@ Após o pedido ser recebido na transportadora, ele é enviado ao consumidor, sen
 ## Fluxograma
 ![Fluxograma](https://pbs.twimg.com/media/E9-s_rxWUAo_MBz?format=jpg&name=small) 
 ## Diagrama de Caso de Uso
-![Diagrama](https://lh3.googleusercontent.com/pw/AM-JKLWc0xHXudOiuxrhD60L6IOVrhBnxsO79uP7-IMhQpwWgvsWg40Hla5b6A2kybUcihr-UoBblZ1phhG4ChkF8eu24zZlfldboRGt8IHYgYObbnEQhpDzmgf1ZInNysnp3I7KqMalyU1t37X9lFEm9vpZ=w618-h588-no?authuser=0)
+![Diagrama](https://lh3.googleusercontent.com/pw/AM-JKLWAs9YQvXJCn07q-dbIXjKkqGcGg-eRQ_fa-zif69a7Vxz4o7K74dgc4hkzu2OYx1PqQhmJsoGwCst0SGOnPxeBQHlnp_qWomICsXqty-iGQN4_S2248ThMhsLL5L7dFdkOfa_bX6CcBjTgwW9uKe0T=w638-h586-no?authuser=0)
 ## Atores e Usos 
 Temos a presença de 3 Atores, sendo respectivamente:
 * Cliente - Em que esse escolhe o produto e realiza o pagamento.
