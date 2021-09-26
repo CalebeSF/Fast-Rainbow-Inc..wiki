@@ -18,6 +18,8 @@ Temos a presença de 3 Atores, sendo respectivamente:
 * Cliente - Em que esse escolhe o produto e realiza o pagamento.
 * Empresa - Em que essa verifica o pagamento para poder liberar o produto.
 * Transportadora - Em que essa recebe o produto e envia ao cliente.
+## Especificação de Cenário de Caso de Uso
+# Casos de Uso
 
 # Fundadores
 ## Calebe Ferreira
