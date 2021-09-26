@@ -10,7 +10,7 @@ A empresa recebe o pedido e ele vai para verificação, se aprovado o pedido e a
 ## Transportadora
 Após o pedido ser recebido na transportadora, ele é enviado ao consumidor, senão a transportadora comunica a empresa que não recebeu o produto. Assim a empresa confirma se o produto foi enviado corretamente e faz o envio ao cliente.
 ## Fluxograma
-![Fluxograma](https://photos.google.com/share/AF1QipNfaJpMuafROv7w0utcr7Hl5MBA8ZBfYR8PqTyURXuUgg5DwHhQAyxE_0CUEiQvAg/photo/AF1QipN_HjxanZn41_N6IO6LzBh8pgGfrbDraGEWtQ4f?key=bEp5dGpGOXVLQnlHajhyejhvWjJ1cDBwdHV1dGJn) 
+![Fluxograma](https://lh3.googleusercontent.com/pw/AM-JKLUaAezfcpnB7WNyu6e17T6TnXj6jtvak8RX6-jvfuuXBxNuVnBjTT2HvCtcfG197wI-QZVk_fdElI1eahS37gcxAW-KAwO8A4aYN5iq3AUHHFUJWu1wFHECD7IVk-ckcVqhj7oALIVdoVsvPBKkxSO6=w1043-h909-no?authuser=0) 
 ## Diagrama de Caso de Uso
 ![Diagrama](https://lh3.googleusercontent.com/pw/AM-JKLWAs9YQvXJCn07q-dbIXjKkqGcGg-eRQ_fa-zif69a7Vxz4o7K74dgc4hkzu2OYx1PqQhmJsoGwCst0SGOnPxeBQHlnp_qWomICsXqty-iGQN4_S2248ThMhsLL5L7dFdkOfa_bX6CcBjTgwW9uKe0T=w638-h586-no?authuser=0)
 ## Atores e Usos 
