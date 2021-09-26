@@ -20,7 +20,7 @@ Temos a presença de 3 Atores, sendo respectivamente:
 * Transportadora - Em que essa recebe o produto e envia ao cliente.
 # Especificação de Cenário de Caso de Uso
 ## Regras de Negócio Casos de Uso 
-
+![Regras](https://lh3.googleusercontent.com/pw/AM-JKLVUEUTcJFBjIXnu1ku_gswaUkhZ_B3Xlc3iQDwh0CEbvsKqJup7htYiIHi8YLETgyGLw1LqS-DjA5utdVqW1YgJcqyuSbtUO2CgpF7fgaBT49eO5ChQmAcJkeABEmZ-FKnKGjR9JKVk7FV5QXPCytpH=w604-h195-no?authuser=0)
 ## Casos de Uso - Realizar o Pedido
 
 ## Casos de Uso - Separar o Pedido
