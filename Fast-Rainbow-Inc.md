@@ -4,9 +4,9 @@
 ![Diagrama](https://lh3.googleusercontent.com/pw/AM-JKLWAs9YQvXJCn07q-dbIXjKkqGcGg-eRQ_fa-zif69a7Vxz4o7K74dgc4hkzu2OYx1PqQhmJsoGwCst0SGOnPxeBQHlnp_qWomICsXqty-iGQN4_S2248ThMhsLL5L7dFdkOfa_bX6CcBjTgwW9uKe0T=w638-h586-no?authuser=0)
 ## Dicionário de Dados
 # Atores
-* (** Cliente:**) Seleciona o produto e realiza o pagamento deste.
-* (**Empresa:**) Verifica o pagamento do produto, aprova ou não este pagamento. Se aprovado, o produto é encaminhado à transportadora. 
-* (**Transportadora:**) Recebe o produto selecionado e envia ao Cliente no prazo estipulado. 
+* ** Cliente:** Seleciona o produto e realiza o pagamento deste.
+* **Empresa:** Verifica o pagamento do produto, aprova ou não este pagamento. Se aprovado, o produto é encaminhado à transportadora. 
+* **Transportadora:** Recebe o produto selecionado e envia ao Cliente no prazo estipulado. 
 # Usos
 *
 
