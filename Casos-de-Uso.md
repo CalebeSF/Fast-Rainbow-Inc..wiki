@@ -17,22 +17,5 @@
 * _**Cadastra para Rastreamento:**_ Ao enviar o produto para a transportadora, a empresa gera um código de rastreamento para o Cliente saber onde seu pedido está.
 * _**Recebe o Produto:**_ O produto é recebido nas instalações da transportadora, e esta verifica se o produto está correto.
 * _**Encaminha o Produto:**_ O produto é encaminhado ao Cliente e entregue no prazo estipulado.
-
-# Fundadores
-## Calebe Ferreira
-* Estudante de Ciências da Computação Universidade Presbiteriana Mackenzie
-* Nível Básico de Python 
-* Nível intermediário de Inglês
-* Interessado pela Área de Modelagem Matemática e Criptografia de dados
-## Mateus de Pasquali
-* Estudante de Ciências da Computação Universidade Presbiteriana Mackenzie
-* Nível Básico de Python, SQL e C
-* Nível avançado de Inglês 
-* Interessado pela Área de Banco de Dados 
-## Nicolas Pinsdorf
-* Estudante de Ciências da Computação Universidade Presbiteriana Mackenzie
-* Nível avançado de Inglês 
-* Interessado pela área de Circuitos Elétricos
-
-
-
+## Diagrama de Classe de Domínio
+![classedominio](https://lh3.googleusercontent.com/pw/AM-JKLWDjvLURW1vkGpbO1ysxbkCWT9CI7bxk2DCNbW5Ym-P9xK8Kwd5tfswkODitACRalRPtcZZDjDJGkxmE990bmMbOe6WyRLjhFbV0PFfc4e6ul_go4B25YgXZ0R_iaVY_U0ZYZoUrpOW8U9miAD58em-=w1280-h700-no?authuser=0)
