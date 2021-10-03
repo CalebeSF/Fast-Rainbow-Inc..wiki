@@ -8,3 +8,18 @@ O cliente realiza o pedido de um produto em nosso site.
 A empresa recebe o pedido e ele vai para verificação, se o pedido e o pagamento for aprovado, o pedido é encaminhado à transportadora.
 ## Transportadora
 Após o pedido ser recebido na transportadora, ele é enviado ao consumidor, senão a transportadora comunica a empresa que não recebeu o produto. Assim a empresa confirma se o produto foi enviado corretamente e faz o envio ao cliente.
+# Fundadores
+## Calebe Ferreira
+* Estudante de Ciências da Computação Universidade Presbiteriana Mackenzie
+* Nível Básico de Python 
+* Nível intermediário de Inglês
+* Interessado pela Área de Modelagem Matemática e Criptografia de dados
+## Mateus de Pasquali
+* Estudante de Ciências da Computação Universidade Presbiteriana Mackenzie
+* Nível Básico de Python, SQL e C
+* Nível avançado de Inglês 
+* Interessado pela Área de Banco de Dados 
+## Nicolas Pinsdorf
+* Estudante de Ciências da Computação Universidade Presbiteriana Mackenzie
+* Nível avançado de Inglês 
+* Interessado pela área de Circuitos Elétricos
