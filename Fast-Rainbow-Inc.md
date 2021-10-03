@@ -14,9 +14,9 @@
 * _**Verifica o Pagamento**_ A empresa verifica se o pagamento foi aprovado ou não, para continuar com o processo.
 * _**Separa o Produto Solicitado**_ Após aprovação do pagamento, o produto é separado do estoque.
 * _**Envia o Produto para a Transportadora**_ Após ser separado do estoque, o produto é encaminhado à transportadora.
-* _**Cadastra para Rastreamento **_ Ao enviar o produto para a transportadora, a empresa gera um código de rastreamento para o Cliente saber onde seu pedido está.
+* _**Cadastra para Rastreamento**_ Ao enviar o produto para a transportadora, a empresa gera um código de rastreamento para o Cliente saber onde seu pedido está.
 * _**Recebe o Produto**_ O produto é recebido nas instalações da transportadora, e esta verifica se o produto está correto.
-* _**Encaminha o Produto **_ O produto é encaminhado ao Cliente e entregue no prazo estipulado.
+* _**Encaminha o Produto**_ O produto é encaminhado ao Cliente e entregue no prazo estipulado.
 
 # Fundadores
 ## Calebe Ferreira
