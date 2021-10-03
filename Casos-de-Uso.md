@@ -19,3 +19,21 @@
 * _**Encaminha o Produto:**_ O produto é encaminhado ao Cliente e entregue no prazo estipulado.
 ## Diagrama de Classe de Domínio
 ![classedominio](https://lh3.googleusercontent.com/pw/AM-JKLWDjvLURW1vkGpbO1ysxbkCWT9CI7bxk2DCNbW5Ym-P9xK8Kwd5tfswkODitACRalRPtcZZDjDJGkxmE990bmMbOe6WyRLjhFbV0PFfc4e6ul_go4B25YgXZ0R_iaVY_U0ZYZoUrpOW8U9miAD58em-=w1280-h700-no?authuser=0)
+## Dicionário de Dados
+# Cliente
+* _**Atributos:**_ Cadastro, composto por: E-mail, senha e CPF.
+* _**Associação:**_ Cliente realiza o Pedido
+# Pedido
+**_* Atributos:_** Preço; Quantidade; Tipo de Pagamento; Disponibilidade no Estoque.
+* _**Associação:**_ Pedido é realizado pelo Cliente; Pedido possui Produto; Pedido finaliza o Pagamento.
+* _**Composição:**_ Pedido é composto pelo Produto.
+# Produto
+* _**Atributo:**_ Estoque.
+* _**Associação:**_ Pagamento finalizado e encaminhado para a transportadora. 
+# Pagamento
+* _**Atributos:**_ Valor; Tipo de Pagamento; Frete; Aprovação.
+* _**Associação:**_ Pagamento é finalizado pelo Pedido.
+* _**Generalização:**_ Cartão de crédito; Boleto; Pix; Cartão de débito.
+# Transportadora
+* _**Atributos:**_ Entrega na data prevista; Código de Rastreio.
+* _**Associação:**_ Entrega o produto para o Cliente
