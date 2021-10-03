@@ -3,11 +3,13 @@
 ## Diagrama de Caso de Uso
 ![Diagrama](https://lh3.googleusercontent.com/pw/AM-JKLWAs9YQvXJCn07q-dbIXjKkqGcGg-eRQ_fa-zif69a7Vxz4o7K74dgc4hkzu2OYx1PqQhmJsoGwCst0SGOnPxeBQHlnp_qWomICsXqty-iGQN4_S2248ThMhsLL5L7dFdkOfa_bX6CcBjTgwW9uKe0T=w638-h586-no?authuser=0)
 ## Dicionário de Dados
-## Atores e Usos 
-Temos a presença de 3 Atores, sendo respectivamente:
-* Cliente - Em que esse escolhe o produto e realiza o pagamento.
-* Empresa - Em que essa verifica o pagamento para poder liberar o produto.
-* Transportadora - Em que essa recebe o produto e envia ao cliente.
+# Atores
+* Cliente: Seleciona o produto e realiza o pagamento deste.
+* Empresa: Verifica o pagamento do produto, aprova ou não este pagamento. Se aprovado, o produto é encaminhado à transportadora. 
+* Transportadora: Recebe o produto selecionado e envia ao Cliente no prazo estipulado. 
+# Usos
+*
+
 # Fundadores
 ## Calebe Ferreira
 * Estudante de Ciências da Computação Universidade Presbiteriana Mackenzie
