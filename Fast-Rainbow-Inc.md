@@ -2,6 +2,7 @@
 ![Fluxograma](https://lh3.googleusercontent.com/pw/AM-JKLUaAezfcpnB7WNyu6e17T6TnXj6jtvak8RX6-jvfuuXBxNuVnBjTT2HvCtcfG197wI-QZVk_fdElI1eahS37gcxAW-KAwO8A4aYN5iq3AUHHFUJWu1wFHECD7IVk-ckcVqhj7oALIVdoVsvPBKkxSO6=w1043-h909-no?authuser=0) 
 ## Diagrama de Caso de Uso
 ![Diagrama](https://lh3.googleusercontent.com/pw/AM-JKLWAs9YQvXJCn07q-dbIXjKkqGcGg-eRQ_fa-zif69a7Vxz4o7K74dgc4hkzu2OYx1PqQhmJsoGwCst0SGOnPxeBQHlnp_qWomICsXqty-iGQN4_S2248ThMhsLL5L7dFdkOfa_bX6CcBjTgwW9uKe0T=w638-h586-no?authuser=0)
+## Dicionário de Dados
 ## Atores e Usos 
 Temos a presença de 3 Atores, sendo respectivamente:
 * Cliente - Em que esse escolhe o produto e realiza o pagamento.
