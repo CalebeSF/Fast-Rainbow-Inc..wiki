@@ -24,7 +24,7 @@
 * _**Atributos:**_ Cadastro, composto por: E-mail, senha e CPF.
 * _**Associação:**_ Cliente realiza o Pedido
 # Pedido
-**_* Atributos:_** Preço; Quantidade; Tipo de Pagamento; Disponibilidade no Estoque.
+* _**Atributos:_** Preço; Quantidade; Tipo de Pagamento; Disponibilidade no Estoque.
 * _**Associação:**_ Pedido é realizado pelo Cliente; Pedido possui Produto; Pedido finaliza o Pagamento.
 * _**Composição:**_ Pedido é composto pelo Produto.
 # Produto
