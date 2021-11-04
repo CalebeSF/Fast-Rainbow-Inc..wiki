@@ -1,7 +1,7 @@
 Para podermos criar o Protótipo de telas para o nosso Sistema, utilizamos a ferramenta "Figma". 
 Segue o link para o teste: https://www.figma.com/proto/EUJ1cRnElNxaatOAlq2WmP/Prototyping-in-Figma?node-id=0%3A2&scaling=scale-down&page-id=0%3A1&starting-point-node-id=0%3A2&show-proto-sidebar=1
 
-# Login - Registro - Página com os Produtos -> Feito por 
+# Login & Registro & Página com os Produtos - Autor: Random1
 ## Tela Inicial 
 ![PaginaInicial](https://lh3.googleusercontent.com/iogR6QPjsTfAd3KDBkiwssUDJiDf5S_Fn6XVTvfMjj-ydLiv2mnvzTWwT5kZqSOPl41OdRZ_nSmZ0UMbESMeDVzDy_RooxavJzsgTywW1EZYbKi2zdhZQpc3O83KDPq2_ADpm6cFZevY--UzGYz9lF0yTPZO9SsmZBlEMGUC0vvMZ1D0115F-o6sScTBn7TKIfTUeiv83rnJQUifTjGXdGV1wF3T4MbVJ3ypq09RzwY-wE7dORtPQQ8XFd-2Pzw-V-9dsa0RttvknTuQ5uXod8Na5WLWQRQph6NlyujoAG3o7zMD8OPZITsBroqj3DQB5GhvflcJi-PtUyi-6f3SOYnNStj3yKmEFGr8FzuyvDIOxyFYvWWQCGRlblkmr7NX42n0_AxyW93Mu_kKP6F_hRBMkd2A_aHkl-tpi6xMDx_FSlCVSL2SmuQltPTAEoGsUw-P8on3WZRARzXNDmDtuZfFonhIbKlZ2zTDv6CkIZLU9Ao45cHzoJwkpnpZupLADPGWChnC7-28QQ_PgFIF5WcRDwE41Hz_g2Q2LGJ4pXoHZeHrArt8C3SIx3tYcfwUyQ-5ZkpyTN2LbxPoZv_vjsufH-992eKKmTYtE7JAfhl2rZ5rZTOgVbhAz_T639Lrusllf-DIZqXbfjXBbNVreWh3Lo2Nvb03gVAj-vmNd-JD2GLiLSGH-CISz3q8zyTaFOuuJRZfVY792aWQV8916R8=w490-h865-no?authuser=0)
 
