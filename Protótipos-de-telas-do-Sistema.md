@@ -21,7 +21,7 @@ Segue o link para o teste: https://www.figma.com/proto/EUJ1cRnElNxaatOAlq2WmP/Pr
 ![PaginaInicial](https://lh3.googleusercontent.com/pw/AM-JKLWuuSwnJTCQJx35bXN9Jq78gmmL3SfglM6Tyqlf39ZXQ5F_2vnH6xAqgbgPJ6LquxJXpKiHCm9FUa6dGNAr38Oq07EHhJS1sqXMZ_BM5zJi29v_y-Bl5oQP0I5o4L0RnZHcBj-IaOk4ERGo41HcPDMp=w511-h875-no?authuser=0)
 
 ## Busca de produtos
-![Busca] (https://lh3.googleusercontent.com/pw/AM-JKLVJ8ZWVIZQJyQJNSjQ7kvM4b7CrzOyVIPc0F2Tsmfec5Z4IbyiGjNJZKEYg-_uBteSCFxHux5kyci9tJWzlLuW972RRXiyne3J71KurunwPX48yypwUQuiJ9wd_CoMmlGlnWW7hgdu7vkLu7Fyp2FHf=w499-h869-no?authuser=0)
+![Busca](https://lh3.googleusercontent.com/pw/AM-JKLVJ8ZWVIZQJyQJNSjQ7kvM4b7CrzOyVIPc0F2Tsmfec5Z4IbyiGjNJZKEYg-_uBteSCFxHux5kyci9tJWzlLuW972RRXiyne3J71KurunwPX48yypwUQuiJ9wd_CoMmlGlnWW7hgdu7vkLu7Fyp2FHf=w499-h869-no?authuser=0)
 
 # Perfil & Carrinho & Pedidos - Autor: Nicolas Pinsdorf
 ## Tela do Perfil
