@@ -1,8 +1,7 @@
 ## Fluxograma
 ![Fluxograma](https://lh3.googleusercontent.com/pw/AM-JKLUaAezfcpnB7WNyu6e17T6TnXj6jtvak8RX6-jvfuuXBxNuVnBjTT2HvCtcfG197wI-QZVk_fdElI1eahS37gcxAW-KAwO8A4aYN5iq3AUHHFUJWu1wFHECD7IVk-ckcVqhj7oALIVdoVsvPBKkxSO6=w1043-h909-no?authuser=0) 
 ## Diagrama de Caso de Uso
-![Diagrama]
-(https://lh3.googleusercontent.com/pw/AM-JKLU5S5Uw4TWWHNGehUKlIctA-pMxsV36BMqL8LtX0Sflmw_mkw60-aPIOXvjuuXsdLEhNqdLrlTsL6Fr4Kh2yDE5K1gZg0n5_RF4y2VTAlIvHefIw17xbHwQon9zDfYXyNxyqG7s51za_FBxwg3dVxM1=w554-h569-no?authuser=0)
+![Diagrama](https://lh3.googleusercontent.com/pw/AM-JKLU5S5Uw4TWWHNGehUKlIctA-pMxsV36BMqL8LtX0Sflmw_mkw60-aPIOXvjuuXsdLEhNqdLrlTsL6Fr4Kh2yDE5K1gZg0n5_RF4y2VTAlIvHefIw17xbHwQon9zDfYXyNxyqG7s51za_FBxwg3dVxM1=w554-h569-no?authuser=0)
 ## Dicionário de Dados
 # Atores
 * **_Cliente:_** Seleciona o produto e realiza o pagamento deste.
