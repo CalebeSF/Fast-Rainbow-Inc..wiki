@@ -8,6 +8,7 @@
 
 # Compra Produto
 ## Feito por Mateus de Pasquali
+![A2](https://lh3.googleusercontent.com/pw/AM-JKLVnJoMA7tLZxogfQO2GMDeG7QMux1lIblAvhC-82-czRk1yQhgZQDS5zD__CEWe9SZdukeUp9isi7hCJfgEKGQL1Nxxj5ebamAlpLYC8GR4JAO7n1MqQx_FzCYtT89u62pz234XeK-umZUBbInUs-CM=w1083-h423-no?authuser=0)
 ![Compra](https://lh3.googleusercontent.com/pw/AM-JKLWebt12CJMypmJpZ8QegRfLvspzdl406GhgK9pn8Rp0K9poU6fph7WEC86gCx0s2dpFP3KFju8UMiT5ufxuNMNR0JUEenXQYSQ_7kWYyQq_PZR4_0exakiOLVCyivzAm4TNib8fBmS8pav6RGn5i1H3=w824-h524-no?authuser=0)
 
 # Separar Pedido
