@@ -13,6 +13,7 @@
 
 # Separar Pedido
 ## Feito por Nicolas Pinsdorf
+![a3](https://lh3.googleusercontent.com/pw/AM-JKLUz3eWZLg-6V1MKu_Tmk9CuPU1QT85abZt0mD3YpHOqdb7lhIrU3vxjoqd6slgqfWX8YiYk19JWqbT6-rtQOGB1le8W0-kT2I61PvQEHVbRLTXrBQtXqwkxMrKupCFqex9fsQjzP_rDqihCtdJif0Rj=w1122-h566-no?authuser=0)
 ![Separa Produto](https://lh3.googleusercontent.com/pw/AM-JKLUb-xEkB5UNI8AXs9DIxZZtDgURKBGqkFfhUakRk9AfTzUHh0i9lj69F4QuKyX9BptUOSQmwrArAUpQ9ldD9GK6SyMlX46GWCxcyzRXgEyZWJZZGTRtB1C-sgguqVl0qBnMQdeNKbN0Xl1EBKng0E4Y=w1280-h692-no?authuser=0)
 
 
