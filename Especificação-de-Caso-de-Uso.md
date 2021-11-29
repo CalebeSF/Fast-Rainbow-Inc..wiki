@@ -6,5 +6,5 @@
 ![Cliente1](https://lh3.googleusercontent.com/pw/AM-JKLUGgC2w46Dq_ihgYAzlttVyv9mQgzIs1wj_JwCYSbqtFLVniLn4gzIqDt00t1Y3Y44VufZJU9tBHi3Xg1hpmwaYvUH59T41o0cW7u1mZVr0Grk5EETYdddsPeczxpnWpzruGECmnouobjsvRO7EJWtR=w538-h806-no?authuser=0)
 ## Casos de Uso "Separar o Pedido" (Mateus de Pasquali)
 ![Empresa](https://lh3.googleusercontent.com/pw/AM-JKLXSqfcVW88c0nNwe8FLJ6UT_g_0zdA5DvjTn_eqsTv6EBtHW6NqHE0rTOZJ7i8iUu6OdaM8v0wanDIZ48R9D9_ajEentEqTcZhdKt7U3t3BT0M_nBii5mYZNrA-FqBwNqxmtR6xCkkf6sx0byJr3lWD=w547-h686-no?authuser=0)
-## Casos de Uso "Enviar o Pedido" (Nicolas Pinsdorf)
+## Casos de Uso "Confirmação para a Transportadora" (Nicolas Pinsdorf)
 ![Transportadora](https://lh3.googleusercontent.com/pw/AM-JKLXh6nE6lMypsr-eXRPixL0FjhzeM4V0zsVgAr3czwPlY8fkatiqAMRQzZAMPfCV9t-RKKSlj3WsY6QIql8HKYcvVptNJnFPob5wd6uOANtScSjaTn7lQ5SZ_IEZx8gsbxx2z6YKX7eBhVszawNgBBo8=w479-h748-no?authuser=0)
