@@ -24,7 +24,8 @@ Segue o link para o teste: https://www.figma.com/proto/EUJ1cRnElNxaatOAlq2WmP/Pr
 ## Busca de produtos
 ![Busca](https://lh3.googleusercontent.com/pw/AM-JKLVJ8ZWVIZQJyQJNSjQ7kvM4b7CrzOyVIPc0F2Tsmfec5Z4IbyiGjNJZKEYg-_uBteSCFxHux5kyci9tJWzlLuW972RRXiyne3J71KurunwPX48yypwUQuiJ9wd_CoMmlGlnWW7hgdu7vkLu7Fyp2FHf=w499-h869-no?authuser=0)
 
-# Perfil & Carrinho & Pedidos - Autor: Nicolas Pinsdorf
+# Separar o Pedido
+## Perfil & Carrinho & Pedidos - Autor: Nicolas Pinsdorf
 ## Tela do Perfil
 ![Perfil](https://lh3.googleusercontent.com/pw/AM-JKLUYTBvPtaO4zMo4n-HktHqF6KiT4QGvNqXSeiBaCtyFVuPdKwi2JCg4ib4J_LRJaWyOm7MI71nkJuOqWxk5go9wSCqx7m2LEkx-Rr6CxzMYdTyWJR9ertFFv6CNIARdBwyChqMwk7I7pL2ckBVSVDEN=w500-h877-no?authuser=0)
 
