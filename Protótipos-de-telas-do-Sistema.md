@@ -35,7 +35,8 @@ Segue o link para o teste: https://www.figma.com/proto/EUJ1cRnElNxaatOAlq2WmP/Pr
 ## Meus Pedidos 
 ![Pedidos](https://lh3.googleusercontent.com/pw/AM-JKLXMkHPY-H2gO4TMPDHKj1L3eozBZmBAKr-yM0PQHt-sK9VqPXQl7ouyMgitqlIi9OSTAOXSN4O3wz-ytfSuVgkZWS8ZS9Dc92BXwUoj52Eo4snkHVwsLBw83l6kqqcguMJbsDBvWpojDIjtV6wEl309=w479-h882-no?authuser=0)
 
-# Pagamento & Opção de entrega & Status do Pedido - Autor: Mateus de Pasquali
+# Enviar o Pedido
+## Pagamento & Opção de entrega & Status do Pedido - Autor: Mateus de Pasquali
 ## Pagamento e Opção de entrega
 ![Pagamento ](https://lh3.googleusercontent.com/pw/AM-JKLUbSPSfddnNHlWXax6eN8miQHOKXOA3RKIEQ-28TLrYO7_EuGjTIxqgOuKvxlMG8OjdcM0_ikBIu8SyqV70INC33CmNRHVC6VGCbPkJlbHjzSPmDc-aTTY-looyZ-zGaT4Zw0MH2JOSYH2TqDfUf8fU=w494-h867-no?authuser=0)
 
