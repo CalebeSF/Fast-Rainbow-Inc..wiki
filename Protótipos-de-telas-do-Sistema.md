@@ -4,7 +4,8 @@ Segue o link para o teste: https://www.figma.com/proto/EUJ1cRnElNxaatOAlq2WmP/Pr
 ## Diagrama de Caso de Uso 
 ![Diagrama](https://lh3.googleusercontent.com/pw/AM-JKLU5S5Uw4TWWHNGehUKlIctA-pMxsV36BMqL8LtX0Sflmw_mkw60-aPIOXvjuuXsdLEhNqdLrlTsL6Fr4Kh2yDE5K1gZg0n5_RF4y2VTAlIvHefIw17xbHwQon9zDfYXyNxyqG7s51za_FBxwg3dVxM1=w554-h569-no?authuser=0)
 
-# Login & Registro & Página com os Produtos - Autor: Mateus Pasquali
+# Realizar Pedido
+## Login & Registro & Página com os Produtos - Autor: Calebe Ferreira
 ## Tela Inicial
 ![Tela Inicial](https://lh3.googleusercontent.com/pw/AM-JKLWKBjJDR-NEmztfe5P92AGXpuBDSM9VPKELpg8VT9RoZlZniOpwSK3Q1OgIpi1zptKeRCHOE1PqLUvpLOgbYXLZ_S4_AIZKlgQpSIXhP6_LXFMhGv5VfrgJz3-Bed6FigNmxnQ4_1kXFq2_3HcBx0EB=w490-h865-no?authuser=0)
 
@@ -33,7 +34,7 @@ Segue o link para o teste: https://www.figma.com/proto/EUJ1cRnElNxaatOAlq2WmP/Pr
 ## Meus Pedidos 
 ![Pedidos](https://lh3.googleusercontent.com/pw/AM-JKLXMkHPY-H2gO4TMPDHKj1L3eozBZmBAKr-yM0PQHt-sK9VqPXQl7ouyMgitqlIi9OSTAOXSN4O3wz-ytfSuVgkZWS8ZS9Dc92BXwUoj52Eo4snkHVwsLBw83l6kqqcguMJbsDBvWpojDIjtV6wEl309=w479-h882-no?authuser=0)
 
-# Pagamento & Opção de entrega & Status do Pedido - Autor: Calebe Sá Ferreira
+# Pagamento & Opção de entrega & Status do Pedido - Autor: Mateus de Pasquali
 ## Pagamento e Opção de entrega
 ![Pagamento ](https://lh3.googleusercontent.com/pw/AM-JKLUbSPSfddnNHlWXax6eN8miQHOKXOA3RKIEQ-28TLrYO7_EuGjTIxqgOuKvxlMG8OjdcM0_ikBIu8SyqV70INC33CmNRHVC6VGCbPkJlbHjzSPmDc-aTTY-looyZ-zGaT4Zw0MH2JOSYH2TqDfUf8fU=w494-h867-no?authuser=0)
 
